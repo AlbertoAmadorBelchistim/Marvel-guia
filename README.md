@@ -6,7 +6,7 @@ Página estática con 116 películas y series de Marvel comparadas con los arcos
 
 - **Fidelidad al cómic** (estimación propia, 0-100) y **veredicto** de calidad: imprescindible, recomendable, opcional o saltable.
 - **Necesidad para la trama**: clave, contexto útil, prescindible o independiente, con el motivo en cada ficha.
-- **Imprescindibles para *Vengadores: Doomsday*** en dos niveles, con cuenta atrás al estreno (18 de diciembre de 2026).
+- **Imprescindibles para *Vengadores: Secret Wars*** en dos niveles (lo que pedía *Doomsday* más *Doomsday* misma), con cuenta atrás al estreno (17 de diciembre de 2027).
 - **Progreso personal**: marcar obras vistas y recomendación de la siguiente, por ruta narrativa del UCM o en modo Doomsday.
 - **Rutas de visionado**: UCM, Netflix, X-Men de Fox, Spider-Man y mapa del multiverso.
 - **Enlaces por obra**: JustWatch según el país elegido (13 disponibles), IMDb, Letterboxd y Marvel Database (Fandom) con el arco de cómic concreto.
